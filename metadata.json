@@ -1,0 +1,6 @@
+{
+  "name": "SecretCalc Vault",
+  "description": "A secret privacy calculator vault app disguised as a normal calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
